@@ -10,11 +10,11 @@
 | Location | MUNICIPIUL BUCUREŞTI, SECTOR 1, STR NICOLAE G. CARANFIL, NR.61C, CLADIREA B. SPATIILE 1E-04 . 1E-07.1E-08 SI E1-08, ET.1 |
 | Website | [https://base.com](https://base.com) |
 | Careers | [https://apply.workable.com/base-com/](https://apply.workable.com/base-com/) |
-| Last Scraped | 2026-11-28 |
+| Last Scraped | 2026-12-04 |
 
 ## Current Job Listings (1)
 
-_Generated: 2026-11-28T15:03:38.486077+00:00_
+_Generated: 2026-12-04T12:30:40.246198+00:00_
 
 ### Business Development Manager
 
