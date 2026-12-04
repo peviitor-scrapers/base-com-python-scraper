@@ -14,7 +14,7 @@
 
 ## Current Job Listings (1)
 
-_Generated: 2026-12-04T12:30:40.246198+00:00_
+_Generated: 2026-12-04T14:20:36.711763+00:00_
 
 ### Business Development Manager
 
